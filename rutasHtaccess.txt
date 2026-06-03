@@ -1,0 +1,14 @@
+# Facturacion Electrónica Costa Rica - Proveedor GTI
+RewriteRule ^FECR_GTI_clientes$ fe_cr_gti/fe_datos_cliente.php
+RewriteRule ^FECR_GTI_clientes_facturar$ fe_cr_gti/fe_facturar_cliente.php
+RewriteRule ^FECR_GTI_proveedores$ fe_cr_gti/fe_datos_proveedor.php
+RewriteRule ^FECR_GTI_proveedores_facturar$ fe_cr_gti/fe_facturar_proveedor.php
+RewriteRule ^FECR_GTI_IncludeConfig$ fe_cr_gti/include_config.php
+RewriteRule ^FECR_GTI_Emitir$ fe_cr_gti/fe_emitir_factura.php
+RewriteRule ^FECR_GTI_VerComprobantes$ fe_cr_gti/fe_ver_comprobantes.php
+RewriteRule ^FECR_GTI_VerComprobantesCompra$ fe_cr_gti/fe_ver_comprobantes_compra.php
+RewriteRule ^FECR_GTI_Descargar$ fe_cr_gti/fe_descargar.php
+RewriteRule ^FECR_GTI_DescargarNC$ fe_cr_gti/fe_descargar_nc.php
+RewriteRule ^FECR_GTI_NC$ fe_cr_gti/fe_nota_credito.php
+RewriteRule ^FECR_GTI_EmitirNC$ fe_cr_gti/fe_emitir_nota_credito.php
+# Facturacion Electrónica Costa Rica - Proveedor GTI [FIN]

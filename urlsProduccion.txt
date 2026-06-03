@@ -1,0 +1,42 @@
+La documentacion original solo cuenta con las url de test, estas son las de produccion 
+
+Insertar documento:
+
+Prod: https://www.facturaelectronica.cr/ApiCargaFactura/api/Documentos/CargarDocumento?pUsuario=elCorreo@gticr.com&pClave=laClave&pNumCuenta=elNumeroDeCuenta
+
+Consulta Correo:
+
+Prod: https://www.facturaelectronica.cr/ApiCargaFactura/api/Documentos/EstadoCorreo?pNumCuenta=numeroDeCuenta&pConsecutivo=00100001010000006377&pUsuario=elCorreo&pClave=laClave
+
+Consulta Hacienda:
+
+Prod: https://www.facturaelectronica.cr/ApiCargaFactura/api/Documentos/EstadoHacienda?pNumCuenta=laCuenta&pConsecutivo=00100001010000006525&pUsuario=elCorreo@gticr.com&pClave=laClave
+
+
+Consulta XML enviado a Hacienda:
+
+Prod: https://www.facturaelectronica.cr/ApiCargaFactura/api/Documentos/ConsultaXMLEnviado?pNumCuenta=laCuenta&pConsecutivo=00100001010000006377&pUsuario=elCorreo@gticr.com&pClave=laClave
+
+Consulta XML de respuesta de Hacienda:
+
+Prod: https://www.facturaelectronica.cr/ApiCargaFactura/api/Documentos/ConsultaXMLRespuesta?pNumCuenta=laCuenta&pConsecutivo=00100001010000006377&pUsuario=elCorreo@gticr.com&pClave=laClave
+
+Reenviar Correo:
+
+Prod:https://www.facturaelectronica.cr/ApiCargaFactura/api/Documentos/ReenviarCorreo?pNumCuenta=laCuenta&pConsecutivo=00100001010000006377&pUsuario=elCorreo@gticr.com&pClave=laClave&pCorreo=correoextra@gticr.com
+
+Consulta documento:
+
+Prod: https://www.facturaelectronica.cr/ApiCargaFactura/api/Documentos/ConsultaDocumento
+
+Consulta bytes de un PDF:
+
+Prod:https://www.facturaelectronica.cr/ApiCargaFactura/api/Documentos/ConsultarBytesPDF?pNumCuenta=&pConsecutivo=&pUsuario=&pClave=
+
+Consulta bytes PDF Emitido:
+
+Prod:https://www.facturaelectronica.cr/ApiCargaFactura/api/Documentos/ObtenerBytesPdfEmision?NumCuenta=numCuenta&usuario=usuario&clave=clave&consecutivo=consecutivo
+
+ 
+
+ 
